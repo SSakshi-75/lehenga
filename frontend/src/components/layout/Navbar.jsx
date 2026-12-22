@@ -46,17 +46,11 @@ const Navbar = () => {
 
   return (
     <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#D4A33B]/35 shadow-sm">
-      {/* Top Announcement Bar */}
-      <div className="bg-[#4A001D] text-[#E8C77B] text-[11px] sm:text-xs py-1.5 px-4 text-center tracking-wide">
-        Complimentary dry-cleaning &amp; insured doorstep delivery across India &nbsp;•&nbsp; Use code{' '}
-        <span className="font-semibold text-white">RANIROYAL15</span> for 15% off
-      </div>
-
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-24 gap-4">
           {/* Exact RANI Brand Logo */}
           <Link to="/" className="shrink-0 flex items-center" onClick={() => setMobileOpen(false)}>
-            <BrandLogo size="md" className="h-[72px] sm:h-[82px]" />
+            <BrandLogo size="md" className="h-[135px] sm:h-[135px]" />
           </Link>
 
           {/* Desktop Navigation */}

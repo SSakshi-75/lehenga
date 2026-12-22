@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { SlidersHorizontal, X, Search } from 'lucide-react';
 import LehengaCard from '../../../components/cards/LehengaCard';
@@ -26,6 +26,12 @@ const CollectionsPage = () => {
   const [availability, setAvailability] = useState('All');
   const [sortBy, setSortBy] = useState('featured');
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
+
+  // Sync URL query params (category / search) when clicking navbar links while staying on /collections
+  useEffect(() => {
+    setCategory(searchParams.get('category') || 'All');
+    setSearch(searchParams.get('search') || '');
+  }, [searchParams]);
 
   const resetFilters = () => {
     setSearch('');
